@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Shelf</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      .background-image {
+        background-image: url("./BookShelfImages/image.png");
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+        height: 600px;
+        margin: 30px;
+        background-color: rgb(36, 86, 36);
+      }
+
+      h2 {
+        text-align: center;
+        margin: 40px 0 30px;
+        font-weight: bold;
+        color: #2b2b2b;
+      }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <img
+            src="./BookShelfImages/logo.jpeg"
+            alt="Avatar Logo"
+            style="width: 40px"
+            class="rounded-pill"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mynavbar"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mynavbar">
+          <ul class="navbar-nav me-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="./bookshelf.html">My World</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./readinglist.html">MY Reading List</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./finished.html">MY Finished List</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./wishlist.html">My Wish List</a>
+            </li>
+          </ul>
+          <form class="d-flex">
+            <input class="form-control me-2" type="text" placeholder="Search" />
+            <button class="btn btn-primary" type="button">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Background image section -->
+    <div class="background-image"></div>
+
+    <!-- Books Section -->
+    <div class="container my-5">
+      <h2>MY BOOKS</h2>
+
+      <div class="row">
+        <!-- Book 1 -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img
+              class="card-img-top"
+              src="https://techrato.com/wp-content/uploads/2020/02/Untitled-865.jpg"
+              alt="Book 1"
+              height="400px"
+            />
+            <div class="card-body">
+              <h4 class="card-title">Jane Eyre</h4>
+              <p class="card-text">By Charlotte Bronte</p>
+              <a href="#" class="btn btn-primary">Finished</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Book 2 -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img
+              class="card-img-top"
+              src="https://i.pinimg.com/originals/1c/db/9f/1cdb9fb5bce887517c9dcf6dba483344.jpg"
+              alt="Book 2"
+              height="400px"
+            />
+            <div class="card-body">
+              <h4 class="card-title">The God Of Small Things</h4>
+              <p class="card-text">By Arundhati Roy</p>
+              <a href="#" class="btn btn-primary">Finished</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Book 3 -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img
+              class="card-img-top"
+              src="https://3.bp.blogspot.com/-8WvQql0TQb8/UyC4G3fvTsI/AAAAAAAAQL0/Sm1gTPb2LxU/s1600/BookThiefBR.jpg"
+              alt="Book 3"
+              height="400px"
+            />
+            <div class="card-body">
+              <h4 class="card-title">The Book Thief</h4>
+              <p class="card-text">by Markus Zusak</p>
+              <a href="#" class="btn btn-primary">Finished</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Book 4 -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img
+              class="card-img-top"
+              src="https://media.karousell.com/media/photos/products/2022/10/1/the_white_tiger__aravind_adiga_1664630965_61f6b523_progressive.jpg"
+              alt="Book 4"
+              height="400px"
+            />
+            <div class="card-body">
+              <h4 class="card-title">The White Tiger</h4>
+              <p class="card-text">By Aravind Adiga</p>
+              <a href="#" class="btn btn-primary">Finished</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Book 5 -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img
+              class="card-img-top"
+              src="https://i.pinimg.com/736x/a9/08/b8/a908b8ca82f9a765fefc076f9e67a2bb.jpg"
+              alt="Book 5"
+              height="400px"
+            />
+            <div class="card-body">
+              <h4 class="card-title">The Fault In Our Stars</h4>
+              <p class="card-text">By Jhon Green</p>
+              <a href="#" class="btn btn-primary">Finished</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Book 6-->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img
+              class="card-img-top"
+              src="https://tse3.mm.bing.net/th/id/OIP.NPKZQk_rrbY8HQqYe7Pm5QHaJ4?pid=Api&h=220&P=0"
+              alt="Book 6"
+              height="400px"
+            />
+            <div class="card-body">
+              <h4 class="card-title">Good Girls Guide To Murder</h4>
+              <p class="card-text">By Holly Jackson</p>
+              <a href="#" class="btn btn-primary">Finished</a>
+            </div>
+          </div>
+        </div>
+        <!-- Book 7-->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img
+              class="card-img-top"
+              src="https://tse1.mm.bing.net/th/id/OIP.uPMCviINAeonAtdpNOAzuwHaJ4?pid=Api&h=220&P=0"
+              alt="Book 7"
+              height="400px"
+            />
+            <div class="card-body">
+              <h4 class="card-title">Me Before You</h4>
+              <p class="card-text">By Jojo Moyes</p>
+              <a href="#" class="btn btn-primary">Finished</a>
+            </div>
+          </div>
+        </div>
+        <!-- Book 8-->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img
+              class="card-img-top"
+              src="https://i.pinimg.com/1200x/b9/6b/93/b96b93a8866869e8f232835bebed2b15.jpg"
+              alt="Book 8"
+              height="400px"
+            />
+            <div class="card-body">
+              <h4 class="card-title">Pride and prejudice</h4>
+              <p class="card-text">By Jane Austen</p>
+              <a href="#" class="btn btn-primary">Finished</a>
+            </div>
+          </div>
+        </div>
+        <!-- Book 9-->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img
+              class="card-img-top"
+              src="https://1.bp.blogspot.com/-ejiMWdX4WSc/XiMG5zWh__I/AAAAAAAAGKI/MlYt-xrE9DQkp6pp8IR4YT-CG-a7sZJtQCLcBGAsYHQ/s1600/202001188738998783635813712.jpg"
+              alt="Book 9"
+              height="400px"
+            />
+            <div class="card-body">
+              <h4 class="card-title">Seven Husbands of Evelyn Hugo</h4>
+              <p class="card-text">By Taylor Jenkins Reid</p>
+              <a href="#" class="btn btn-primary">Finished</a>
+            </div>
+          </div>
+        </div>
+        <!-- Book 10-->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img
+              class="card-img-top"
+              src="https://i.pinimg.com/1200x/5f/6f/da/5f6fdae6964075c55de058af260fc79f.jpg"
+              alt="Book 10"
+              height="400px"
+            />
+            <div class="card-body">
+              <h4 class="card-title">Blue Umbrella</h4>
+              <p class="card-text">By Ruskin Bond</p>
+              <a href="#" class="btn btn-primary">Finished</a>
+            </div>
+          </div>
+        </div>
+        <!-- Book 11-->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img
+              class="card-img-top"
+              src="https://tse2.mm.bing.net/th/id/OIP._qxEHrlb9Q183WQE4WMJZAAAAA?pid=Api&h=220&P=0"
+              alt="Book 11"
+              height="400px"
+            />
+            <div class="card-body">
+              <h4 class="card-title">Karuthachan</h4>
+              <p class="card-text">By S K Harinath</p>
+              <a href="#" class="btn btn-primary">Finished</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
